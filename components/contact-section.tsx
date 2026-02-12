@@ -58,7 +58,7 @@ export function ContactSection() {
                 <div>
                   <p className="text-xs text-muted-foreground">{"Phone"}</p>
                   <p className="text-sm font-medium text-card-foreground">
-                    {"+916381084524"}
+                    {"+91XXXXXXXXXX"}
                   </p>
                 </div>
               </div>
